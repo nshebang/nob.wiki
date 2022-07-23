@@ -42,4 +42,4 @@ Once you've created a new blog, the following file structure will be generated:
 * **index.html**: The index of your blog, it contains a HTML list (`<ul>`, `{{.entries}}`) of your blog posts, sorted by date.
 * **post.html**: This template will be used to generate the HTML pages of your blog posts. Every time you run `nob build` several copies of this file are generated in `<your blog folder>/` and they are filled with your entries' contents.
 * **rss.xml**: The template of your blog RSS feed.
-* **my_blog_link.txt**: The URL of your blog root. Example: https://mysite.neocities.org/blog
+* **my_blog_link.txt**: The URL of your blog. Example: https://mysite.neocities.org/blog or https://myblog.neocities.org
