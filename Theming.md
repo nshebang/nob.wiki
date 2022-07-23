@@ -12,7 +12,7 @@ nob does not have a theming system. However, you can freely link any CSS stylesh
 ...
 ```
 
-Note that the CSS file should be placed in your the root directory of your blog, NOT in the templates directory:
+Note that the CSS file should be placed in the root directory of your blog, NOT in the templates directory:
 
 ```
 📁 <your blog directory>
