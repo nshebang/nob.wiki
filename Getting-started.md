@@ -22,8 +22,8 @@ Examples:
 Once you've created a new blog, the following file structure will be generated:
 
 ```
-📁 <your website root folder>
-|_ 📁 <your blog folder>
+📁 <your website root directory>
+|_ 📁 <your blog directory>
    |_ 📁 nob
       |_ 📁 drafts
       |_ 📁 templates
