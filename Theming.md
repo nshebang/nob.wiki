@@ -1,4 +1,4 @@
-nob does not have a theming system. However, you can freely link any CSS stylesheet you want to your blog HTML. To do this, go to your templates directory and edit `index.html` and `post.html` and add a `<meta>` tag to link a stylesheet:
+nob does not have a theming system. However, you can freely link any CSS stylesheet you want to your blog HTML. To do this, go to your templates directory and edit `index.html` and `post.html` and add a `<link>` tag to link a stylesheet:
 
 ```
 ...
