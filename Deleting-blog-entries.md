@@ -24,5 +24,5 @@ To do this, you'd need to run: `rm ai_generated_bird_photos.html nob/drafts/ai_g
 
 Finally, just run `nob build` to apply changes.
 
-#### `--autodelete` option (nob 1.1.0+ only)
+## `--autodelete` option (nob 1.1.0+ only)
 If you run `nob build --autodelete` or `nob build -d`, the program will apply changes and automatically delete any HTML files that don't have a Markdown draft.
