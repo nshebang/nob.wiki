@@ -23,3 +23,6 @@ Let's say you want to delete the entry titled "AI generated bird photos":
 To do this, you'd need to run: `rm ai_generated_bird_photos.html nob/drafts/ai_generated_bird_photos.md` (assuming you are using Linux or Mac OS)
 
 Finally, just run `nob build` to apply changes.
+
+#### `--autodelete` option (nob 1.1.0+ only)
+If you run `nob build --autodelete` or `nob build -d`, the program will apply changes and automatically delete any HTML files that don't have a Markdown draft.
