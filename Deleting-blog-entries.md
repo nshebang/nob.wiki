@@ -8,7 +8,7 @@ Let's say you want to delete the entry titled "Kant's transcendental subject":
 |_ 📁 nob
 |  |_ 📁 drafts
 |     |_ how_to_install_neovim.md
-|     |_ kant_s_transcendental_subject.md
+|     |_ kants_transcendental_subject.md
 |     |_ markdown_tutorial.md
 |  |_ 📁 templates
 |     |_ 📄 index.html
@@ -16,7 +16,7 @@ Let's say you want to delete the entry titled "Kant's transcendental subject":
 |     |_ 📄 rss.xml
 |     |_ 📄 my_blog_link.txt
 |_ 📄 how_to_install_neovim.html
-|_ 📄 kant_s_transcendental_subject.html
+|_ 📄 kants_transcendental_subject.html
 |_ 📄 markdown_tutorial.html
 ```
 
