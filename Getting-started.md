@@ -1,12 +1,12 @@
 # Before you get started
-You need to store a local copy of your website, and upload your blog files every time you make changes to your blog posts, CSS stylesheet, templates or any other static files of your website. If you haven't downloaded your website files to your computer, you should sign in to your Neocities account and go to Edit Site → Page bottom → Download entire site. Then, just extract your site files and place them somewhere on your computer (for example, your `$HOME` directory or `~/` if you are using Linux)
+You need to store a local copy of your neocities website, and then upload or "push" your blog files every time you make changes to your blog posts, CSS stylesheets, scripts, templates or any other static files of your website. If you haven't downloaded your website files to your computer, you should sign in to your Neocities account and go to Edit Site → Page bottom → Download entire site.
 
 It is also highly recommended to install [Neocities CLI](https://neocities.org/cli). It is a very useful tool to quickly upload your site files from the command line, instead of having to use the web interface. Nob is Neocities CLI-friendly.
 
 # Creating a blog
-First, you need to enter your site directory. For example, if your site files are in `~/web/my-neocities-website`, run `cd ~/web/my-neocities-website`
+First, you need to open the directory where your website files are stored. For example, if your site files are in `~/web/my-neocities-website`, run `cd ~/web/my-neocities-website`
 
-Once you entered the directory, run the following command to create a new blog:
+Once you opened the directory, run the following command to create a new blog:
 
 `nob create <blog directory name>`
 
