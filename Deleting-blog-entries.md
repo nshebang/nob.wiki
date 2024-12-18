@@ -1,6 +1,8 @@
-nob doesn't have a `delete` command or anything similar. If you want to delete an entry, you need to delete its Markdown draft and its HTML file.
+Before reading this, please note that there is a difference between deleting an entry and [making it draft](https://github.com/nshebang/nob/wiki/The-build-command) (unpublishing it)
 
-#### Example
+nob doesn't have a `delete` command or anything similar. If you want to delete an entry, you need to delete its Markdown and HTML files manually.
+
+## Example
 Let's say you want to delete the entry titled "Kant's transcendental subject":
 
 ```
@@ -20,9 +22,9 @@ Let's say you want to delete the entry titled "Kant's transcendental subject":
 |_ 📄 markdown_tutorial.html
 ```
 
-To delete the entry, you'd need to run: `rm kant_s_transcendental_subject.html kant_s_transcendental_subject.md` (assuming you are using Linux or MacOS)
+To delete the entry, you'd need to run: `rm kant_s_transcendental_subject.html .nob/entries/kant_s_transcendental_subject.md` (assuming you are using Linux or MacOS and you run the command from the root directory of your blog)
 
 Finally, just rebuild the blog (`nob build`) to apply the changes.
 
 ## `--autodelete` option (nob 1.1.0+ only)
-If you run `nob build --autodelete` or `nob build -d`, the program will apply changes and automatically delete any HTML files that don't have a Markdown draft.
+If you run `nob build --autodelete` or `nob build -d`, the program will apply all changes and automatically delete any HTML files that don't have a Markdown file in `.nob/entries/`.
