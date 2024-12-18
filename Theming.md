@@ -15,7 +15,7 @@ Nob does not have a theming system. This is a feature. You can freely link any C
 Please note that the CSS stylesheet file(s) should be placed in the root directory of your blog, NOT in the templates directory:
 
 ```
-📁 <your blog directory>
+📁 <your blog root directory>
 |_ 📁 .nob
 |  |_ 📁 entries
 |  |_ 📁 templates
