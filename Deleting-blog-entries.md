@@ -6,9 +6,9 @@ nob doesn't have a `delete` command or anything similar. If you want to delete a
 Let's say you want to delete the entry titled "Kant's transcendental subject":
 
 ```
-📁 <your blog directory>
-|_ 📁 nob
-|  |_ 📁 drafts
+📁 <your blog root directory>
+|_ 📁 .nob
+|  |_ 📁 entries
 |     |_ how_to_install_neovim.md
 |     |_ kants_transcendental_subject.md
 |     |_ markdown_tutorial.md
