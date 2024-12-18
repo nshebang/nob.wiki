@@ -29,7 +29,7 @@ Once you've created a new blog, the following file structure will be generated:
 
 ```
 📁 <your website root directory>
-|_ 📁 <your blog directory>
+|_ 📁 <your blog root directory>
    |_ 📁 .nob
       |_ 📁 entries
       |_ 📁 templates
