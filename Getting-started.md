@@ -10,7 +10,7 @@ Once you opened the directory, run the following command to create a new blog:
 
 `nob create <blog directory name>`
 
-It's highly recommended to specify the URL to your neocities blog too:
+It's highly recommended to specify the URL of your neocities blog too:
 
 `nob creeate <blog directory name> -u <url of your neocities blog>`
 
