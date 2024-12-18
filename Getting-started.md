@@ -14,7 +14,7 @@ It's highly recommended to specify the URL to your neocities blog too:
 
 `nob creeate <blog directory name> -u <url of your neocities blog>`
 
-Examples:
+## Examples
 
 `nob create my-blog`
 
