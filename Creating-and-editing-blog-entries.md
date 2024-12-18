@@ -5,7 +5,7 @@ It is highly recommended to enter a title for the new entry. Example: `nob new "
 Please note that `nob new` creates ___Markdown entries___ and not HTML static files. This means your entries are not immediately posted after you create them. You need (re)__build__ the site HTML files by running `nob build` to apply any changes you make to your blog entries or static files (HTML)
 
 # Drafts
-Since version 2.0.0, drafts work in a different more convenient way than they used to. When you create an entry, nob creates the Markdown file for it and some metadata that looks like this:
+Since version 2.0.0, drafts work in a different and more convenient way than they used to. When you create an entry, nob creates the Markdown file for it and some metadata that looks like this:
 
 ```
 ---
