@@ -1,4 +1,4 @@
-nob does not have a theming system. However, you can freely link any CSS stylesheet you want to your blog HTML files. To do this, go to your templates directory and edit `index.html` and `post.html` and add a `<link>` tag to link a stylesheet:
+Nob does not have a theming system. This is a feature. You can freely link any CSS stylesheet you want to your blog HTML files. To do this, go to your templates directory, edit `index.html` and `post.html`, and add a `<link>` tag to link a stylesheet:
 
 ```
 ...
@@ -12,12 +12,12 @@ nob does not have a theming system. However, you can freely link any CSS stylesh
 ...
 ```
 
-Note that the CSS file should be placed in the root directory of your blog, NOT in the templates directory:
+Please note that the CSS stylesheet file(s) should be placed in the root directory of your blog, NOT in the templates directory:
 
 ```
 📁 <your blog directory>
-|_ 📁 nob
-|  |_ 📁 drafts
+|_ 📁 .nob
+|  |_ 📁 entries
 |  |_ 📁 templates
 |     |_ 📄 index.html ← edit this one
 |     |_ 📄 post.html ← and this one, too
