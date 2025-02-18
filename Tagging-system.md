@@ -22,7 +22,7 @@ TAGS: cooking, travel, food
 
 Adding tags to an entry will enable tags for that specific entry, however, they won't be magically rendered to its HTML page. You need to edit the template page of your blog posts to make Nob render the tags on build time:
 
-```
+```html
 <!doctype html>
 <html>
 <head>
@@ -58,7 +58,7 @@ Let's make the tagging system useful. We will implement post categories by class
 
 First, let's change our index page template `.nob/templates/index.html`:
 
-```
+```html
 <!doctype html>
 <html>
 <head>
@@ -93,7 +93,7 @@ First, let's change our index page template `.nob/templates/index.html`:
 
 We should edit `.nob/templates/post.html` as well:
 
-```
+```html
 <!doctype html>
 <html>
 <head>
@@ -126,7 +126,7 @@ We should edit `.nob/templates/post.html` as well:
 Then, we should create the following scripts in the root directory of our blog:
 
 categories.js
-```
+```js
 window.addEventListener('load', () => {
   const entries = document.querySelectorAll('#entry-list li')
   const hash = window.location.hash.substring(1)
@@ -144,7 +144,7 @@ window.addEventListener('hashchange', () => location.reload())
 ```
 
 links.js
-```
+```js
 window.addEventListener('load', () => {
   const tags = document.getElementsByClassName('nob-tag')
   Array.from(tags).map(tag => {
@@ -161,7 +161,7 @@ After creating these scripts, run `nob build` to re-build the static HTML files 
 
 This is probably the easiest thing to do. All tags rendered by nob are `<span class="nob-tag"></span>` elements. If you want to style them, add something like this to the CSS stylesheet of your blog:
 
-```
+```css
 .nob-tag {
   padding: 4px;
   margin: 2px;
