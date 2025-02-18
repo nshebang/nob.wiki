@@ -1,0 +1,1 @@
+This is a simple tutorial on how to use Nob's post tagging system. 
