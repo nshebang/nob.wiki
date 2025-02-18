@@ -7,4 +7,7 @@ Welcome to the nob wiki. The following are some tutorials that you may find usef
 * [Using nob and Neocities CLI together](https://github.com/nanavortex/nob/wiki/Using-nob-and-Neocities-CLI-together)
 * [Theming](https://github.com/nanavortex/nob/wiki/Theming)
 
+#### Advanced
+* [Tagging system](https://github.com/nshebang/nob/wiki/Tagging-system)
+
 Please note that nob is a tool intended to be used from a command-line interface.
