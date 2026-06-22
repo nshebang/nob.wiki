@@ -22,7 +22,7 @@ Let's say you want to delete the entry titled "Kant's transcendental subject":
 |_ 📄 markdown_tutorial.html
 ```
 
-To delete the entry, you'd need to run: `rm kant_s_transcendental_subject.html .nob/entries/kant_s_transcendental_subject.md` (assuming you are using Linux or MacOS and you run the command from the root directory of your blog)
+To delete the entry, you'd need to run: `rm kant_s_transcendental_subject.html .nob/entries/kant_s_transcendental_subject.md` (on Windows you can do this too if you are using Gitbash, or use the equivalent Powershell command).
 
 Finally, just rebuild the blog (`nob build`) to apply the changes.
 
