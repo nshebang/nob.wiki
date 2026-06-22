@@ -21,7 +21,7 @@ If you want to set an entry as a draft you can simply change the `DRAFT` option 
 **Important**: Entry metadata is required for nob to properly process the entry.
 
 # The default text editor
-Nob will use the text editor indicated by the environment variable `$EDITOR` to open your new entries. In case this variable is not set, the default text editor nob will use to open new entry drafts is [nano](https://www.nano-editor.org/). On Linux and MacOS, you can set this variable by simply adding the line `export EDITOR=vim` to your `~/.bashrc` or `~/.zshrc` file. On Windows, you need to edit the `$EDITOR` from the environment variables GUI editor.
+Nob will use the text editor indicated by the environment variable `$EDITOR` to open your new entries. In case this variable is not set, the default text editor nob will use to open new entry drafts is [nano](https://www.nano-editor.org/). On Linux and MacOS, you can set this variable by simply adding the line `export EDITOR=vim` to your `~/.bashrc` or `~/.zshrc` file. On Windows you can do the same I believe as long as you're using Gitbash.
 
 # Editing your entries
 The editable Markdown versions of your entries are stored in `<your blog root>/.nob/entries`. If you want to edit an entry, just open its file (`.nob/entries/<title>.md`) using your preferred text editor, save it once you've finished, and [rebuild](https://github.com/nshebang/nob/wiki/The-build-command) the blog.
