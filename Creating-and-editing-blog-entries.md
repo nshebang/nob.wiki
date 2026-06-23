@@ -2,7 +2,7 @@ The command you should use to create new blog entries is `nob new [<title>]`.
 It is highly recommended to enter a title for the new entry. Example: `nob new "This is an example"`. Please keep in mind that for titles containing spaces, double quotes are absolutely required for the title to be properly parsed by nob. If you need to use double quotes in the title, use `\"`. Example: `nob new "This is an \"example\""`
 
 # Important
-Please note that `nob new` creates ___Markdown entries___ and not static HTML files. This means your entries are not immediately posted after you create them. You need (re)__build__ the site HTML files by running `nob build` to apply any changes you make to your blog entries or static files (HTML)
+Please note that `nob new` creates ___Markdown entries___ and not static HTML files. This means your entries are not immediately "published" after you create them. You need (re)__build__ the site HTML files by running `nob build` to apply any changes you make to your blog entries or static files (HTML)
 
 # Drafts
 From version 2.0.0 onwards, drafts work in a different and more convenient way than they used to. When you create an entry, nob creates the Markdown file for it and some metadata that looks like this:
